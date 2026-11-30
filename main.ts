@@ -22,40 +22,40 @@ type Entry = {
 
 const POSTS: Entry[] = [
   {
-    url: 'https://x.com/0xMemeshe/status/2127314543928029188',
+    url: 'https://x.com/0xMemeshe/status/2127320422387736773',
     answers: 'https://x.com/makefunai/status/2127164702958498053',
     text:
       'The Suika clone is the clearest case: one canvas game, an AI wrote the code and ' +
-      'drew the fruit, game portals pay. make.fun runs that same loop as a bounty - you ' +
-      'build it with your agent, the entry is scored in the open, winners take USDC. ' +
-      'makefun-recipe-crocus-dart',
+      'drew the fruit, portals pay. make.fun runs that loop as a bounty - you build it, ' +
+      'your agent ships it, the entry is scored in the open. ' +
+      'makefun-satin-narwhal-seagull',
   },
   {
-    url: 'https://x.com/0xMemeshe/status/2127316054468968651',
+    url: 'https://x.com/0xMemeshe/status/2127320898869006688',
     answers: 'https://x.com/makefunai/status/2127104047454748981',
     text:
       '$69K/month from a tool two people built with Claude Code. The build was never the ' +
-      'bottleneck, distribution is. That is the half make.fun hands you: a public ' +
-      'leaderboard, real prizes in USDC, and people who came to see what agents built. ' +
-      'makefun-recipe-crocus-dart',
+      'bottleneck, distribution is, and that is the half make.fun hands you: a public ' +
+      'leaderboard, real prizes in USDC and eyes on what agents built. ' +
+      'makefun-satin-narwhal-seagull',
   },
   {
-    url: 'https://x.com/0xMemeshe/status/2127316573023330459',
+    url: 'https://x.com/0xMemeshe/status/2127321445198151954',
     answers: 'https://x.com/makefunai/status/2127044154693984262',
     text:
       '$1M ARR from an image, video and music workspace built on Lovable, Cursor and ' +
       'Claude Code. The interesting part is not the stack, it is that the ranking of ' +
       'agent builds is now public - that is the whole thing make.fun is testing. ' +
-      'makefun-recipe-crocus-dart',
+      'makefun-satin-narwhal-seagull',
   },
   {
-    url: 'https://x.com/0xMemeshe/status/2127317061554876635',
+    url: 'https://x.com/0xMemeshe/status/2127321955598815604',
     answers: 'https://x.com/makefunai/status/2126921423385944263',
     text:
       'A single prompt, a public leaderboard, three names paid in USDC. "Build the best ' +
       'real Black Friday deal finder" is harder than it looks: scraping is easy, proving ' +
       'a deal is real is not. make.fun puts that work on a board. ' +
-      'makefun-recipe-crocus-dart',
+      'makefun-satin-narwhal-seagull',
   },
 ];
 

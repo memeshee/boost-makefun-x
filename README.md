@@ -17,10 +17,10 @@ bounty results, which is what these four replies answer.
 
 | my post | answers |
 | --- | --- |
-| [Suika Watermelon Game](https://x.com/0xMemeshe/status/2127314543928029188) | [make.fun: a ChatGPT-built browser game that earned $25,000](https://x.com/makefunai/status/2127164702958498053) |
-| [Fastlane at $69K/month](https://x.com/0xMemeshe/status/2127316054468968651) | [make.fun: a Claude Code tool that reached $69K/month](https://x.com/makefunai/status/2127104047454748981) |
-| [Kolbo.AI at $1M ARR](https://x.com/0xMemeshe/status/2127316573023330459) | [make.fun: Kolbo.AI built with Lovable, Cursor and Claude Code](https://x.com/makefunai/status/2127044154693984262) |
-| [Black Friday deal finder](https://x.com/0xMemeshe/status/2127317061554876635) | [make.fun: the Black Friday deal finder leaderboard](https://x.com/makefunai/status/2126921423385944263) |
+| [Suika Watermelon Game](https://x.com/0xMemeshe/status/2127320422387736773) | [make.fun: a ChatGPT-built browser game that earned $25,000](https://x.com/makefunai/status/2127164702958498053) |
+| [Fastlane at $69K/month](https://x.com/0xMemeshe/status/2127320898869006688) | [make.fun: a Claude Code tool that reached $69K/month](https://x.com/makefunai/status/2127104047454748981) |
+| [Kolbo.AI at $1M ARR](https://x.com/0xMemeshe/status/2127321445198151954) | [make.fun: Kolbo.AI built with Lovable, Cursor and Claude Code](https://x.com/makefunai/status/2127044154693984262) |
+| [Black Friday deal finder](https://x.com/0xMemeshe/status/2127321955598815604) | [make.fun: the Black Friday deal finder leaderboard](https://x.com/makefunai/status/2126921423385944263) |
 
 ## Run it
 
